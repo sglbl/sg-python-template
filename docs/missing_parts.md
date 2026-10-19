@@ -1,14 +1,3 @@
-Listed directory sg_project_template
-Viewed ARCHITECTURE.md:1-331
-Listed directory .github
-Listed directory workflows
-Viewed cml_train_eval.yaml:1-74
-Viewed compose.yaml:1-136
-Viewed MLOPS_ROADMAP.md:1-181
-Viewed serve_api.py:1-57
-Searched for "kubernetes"
-Viewed MLOPS_RATING.md:1-97
-
 Your application (`sg_project_template`) is **directly related** to this entire ecosystem. In fact, it is designed as a **production-grade MLOps template using Clean Architecture**. 
 
 Here is how your codebase maps to these topics, followed by a breakdown of what the missing concepts are and where they fit in production.
