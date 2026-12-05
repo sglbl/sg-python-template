@@ -160,7 +160,7 @@ _**
 data/docs/sg_**
 
 # Agent detail, remove it if you want to sync
-.agents/**
+remote_cache**
 
 # MLOps runtime artifacts & local databases
 mlruns/
